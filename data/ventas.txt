@@ -1,3 +1,4 @@
 Código de Venta: 1, Cédula del Cliente: , Valor Total: 1.0, Valor IVA: 11.0, Valor Total con IVA: 1.0
 Código de Venta: 2, Cédula del Cliente: 1, Valor Total: 15.0, Valor IVA: 1.0, Valor Total con IVA: 1.0
 Código de Venta: 4, Cédula del Cliente: 1, Valor Total: 0.0, Valor IVA: 1.0, Valor Total con IVA: 1.0
+CÃ³digo de Venta: 6, CÃ©dula del Cliente: 7944, Valor Total: 320150.0, Valor IVA: 67231.5, Valor Total con IVA: 387381.5

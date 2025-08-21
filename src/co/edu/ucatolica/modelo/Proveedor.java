@@ -29,7 +29,7 @@ public class Proveedor implements Serializable {
 	}
 	public String buscarProv(String nit ){
 		if (nit.equals("")){
-			return("el esta bacio");
+			return("el esta vacio");
 		}
 		ArchivosBinariosProveedor persis =new ArchivosBinariosProveedor();
 		Proveedor prov=persis.bucarProveedor(nit);
